@@ -1,0 +1,53 @@
+C:\Users\DELL\Desktop\teste4\bin\Debug\net472\SupervisorioPLM2.exe.config
+C:\Users\DELL\Desktop\teste4\bin\Debug\net472\SupervisorioPLM2.exe
+C:\Users\DELL\Desktop\teste4\bin\Debug\net472\SupervisorioPLM2.pdb
+C:\Users\DELL\Desktop\teste4\bin\Debug\net472\NModbus4.dll
+C:\Users\DELL\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.AssemblyInfo.cs
+C:\Users\DELL\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\teste4\obj\Debug\net472\Supervis.0F86F0CD.Up2Date
+C:\Users\DELL\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.exe
+C:\Users\DELL\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.pdb
+C:\Users\DELL\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.exe.config
+C:\Users\DELL\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.Form1.resources
+C:\Users\DELL\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.csproj.GenerateResource.cache
+C:\Users\DELL\Desktop\FELIPE\teste4\obj\Debug\net472\SupervisorioPLM2.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\FELIPE\teste4\obj\Debug\net472\SupervisorioPLM2.exe.config
+C:\Users\DELL\Desktop\FELIPE\teste4\obj\Debug\net472\SupervisorioPLM2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\FELIPE\teste4\obj\Debug\net472\SupervisorioPLM2.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\FELIPE\teste4\obj\Debug\net472\SupervisorioPLM2.AssemblyInfo.cs
+C:\Users\DELL\Desktop\FELIPE\teste4\obj\Debug\net472\SupervisorioPLM2.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\FELIPE\teste4\obj\Debug\net472\SupervisorioPLM2.exe
+C:\Users\DELL\Desktop\FELIPE\teste4\obj\Debug\net472\SupervisorioPLM2.pdb
+C:\Users\DELL\Desktop\FELIPE\teste4\bin\Debug\net472\SupervisorioPLM2.exe.config
+C:\Users\DELL\Desktop\FELIPE\teste4\bin\Debug\net472\SupervisorioPLM2.exe
+C:\Users\DELL\Desktop\FELIPE\teste4\bin\Debug\net472\SupervisorioPLM2.pdb
+C:\Users\DELL\Desktop\FELIPE\teste4\bin\Debug\net472\NModbus4.dll
+C:\Users\DELL\Desktop\FELIPE\teste4\obj\Debug\net472\Supervis.0F86F0CD.Up2Date
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\bin\Debug\net472\SupervisorioPLM2.exe.config
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\bin\Debug\net472\SupervisorioPLM2.exe
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\bin\Debug\net472\SupervisorioPLM2.pdb
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\bin\Debug\net472\NModbus4.dll
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\obj\Debug\net472\SupervisorioPLM2.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\obj\Debug\net472\SupervisorioPLM2.exe.config
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\obj\Debug\net472\SupervisorioPLM2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\obj\Debug\net472\SupervisorioPLM2.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\obj\Debug\net472\SupervisorioPLM2.AssemblyInfo.cs
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\obj\Debug\net472\SupervisorioPLM2.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\obj\Debug\net472\Supervis.0F86F0CD.Up2Date
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\obj\Debug\net472\SupervisorioPLM2.exe
+C:\Users\DELL\Desktop\FELIPE\tralha\teste4\obj\Debug\net472\SupervisorioPLM2.pdb
+c:\Users\Gdrives Bancada\Desktop\teste4\bin\Debug\net472\SupervisorioPLM2.exe.config
+c:\Users\Gdrives Bancada\Desktop\teste4\bin\Debug\net472\SupervisorioPLM2.exe
+c:\Users\Gdrives Bancada\Desktop\teste4\bin\Debug\net472\SupervisorioPLM2.pdb
+c:\Users\Gdrives Bancada\Desktop\teste4\bin\Debug\net472\NModbus4.dll
+c:\Users\Gdrives Bancada\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.csproj.AssemblyReference.cache
+c:\Users\Gdrives Bancada\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Gdrives Bancada\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.AssemblyInfoInputs.cache
+c:\Users\Gdrives Bancada\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.AssemblyInfo.cs
+c:\Users\Gdrives Bancada\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.csproj.CoreCompileInputs.cache
+C:\Users\Gdrives Bancada\Desktop\teste4\obj\Debug\net472\Supervis.0F86F0CD.Up2Date
+c:\Users\Gdrives Bancada\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.exe
+c:\Users\Gdrives Bancada\Desktop\teste4\obj\Debug\net472\SupervisorioPLM2.pdb
